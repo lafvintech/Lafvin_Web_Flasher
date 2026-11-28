@@ -131,7 +131,8 @@
             {
               "id": "ALL-IN-ONE",
               "name": "ALL-IN-ONE",
-              "manifest_path": "firmware/LA075/LAFVIN ESP32 S3 Multimedia Kit/1.0.json"
+              "manifest_path": "firmware/LA075/LAFVIN ESP32 S3 Multimedia Kit/1.0.json",
+              "notes_path": "firmware/LA075/LAFVIN ESP32 S3 Multimedia Kit/version.txt"
             }
           ]
         }
