@@ -356,6 +356,24 @@
           ]
         }
       ]
+    },
+    {
+      "id": "LB021",
+      "name": "ESP32S3 2.7 Touch EPD",
+      "image": "firmware/LB021/LB021.png",
+      "firmwares": [
+        {
+          "id": "xiaozhi_27_epd",
+          "name": "xiaozhi_27_epd",
+          "versions": [
+            {
+              "id": "v1.0",
+              "name": "v1.0",
+              "manifest_path": "firmware/LB018/xiaozhi-rlcd/1.0.json"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
