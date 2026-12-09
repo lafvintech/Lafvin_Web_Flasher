@@ -369,7 +369,7 @@
             {
               "id": "v1.0",
               "name": "v1.0",
-              "manifest_path": "firmware/LB018/xiaozhi-rlcd/1.0.json"
+              "manifest_path": "firmware/LB021/xiaozhi_27_epd/1.0.json"
             }
           ]
         }

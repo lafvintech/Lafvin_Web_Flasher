@@ -6,7 +6,7 @@
       "chipFamily": "ESP32-S3",
       "parts": [
         {
-          "path": "xiaozhi_27_epd.bin",
+          "path": "merged-binary.bin",
           "offset": 0
         }
       ]
